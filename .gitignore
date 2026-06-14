@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.vscode/
+.DS_Store
+
+# Optional extracted copy of data_archive/data.zip.
+# The pipeline reads the zip directly, so this directory is not required.
+data/*
+!data/README.md
